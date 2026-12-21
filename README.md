@@ -6,9 +6,9 @@ A career built in Manchester and Australia, now rooted in Camden, London NW1. I 
 
 ## Background
 
-- **ex-AVP, Braze** — built a team of 26 and a partner ecosystem of 1,500+.
+- **ex-AVP, Braze**: led a team of 7 direct reports within a 26-person global partnerships function, and a partner ecosystem of 1,500+.
 - **ex-National Managing Director, Carat ANZ** — A$1.1bn in client investment.
-- B&T-recognised, FRSA, and AI-credentialled.
+- B&T-recognised, FRSA.
 
 ## Now
 
